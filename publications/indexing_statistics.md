@@ -138,11 +138,11 @@ The ResearchGate profile lists 519 research items. After excluding 52 dataset/fi
 | With DOI (Crossref or ResearchGate record) | 67 |
 | Without DOI | 34 |
 
-**Total in repository: 462 works.** (2 added 25 Nov, 1 added 27 Nov, 2 added 29 Nov, 1 added 2 Dec, 1 added 7 Dec, 1 added 9 Dec, 1 added 10 Dec, 1 added 11 Dec, 4 added 14 Dec, 2 added 17 Dec and 1 added 21 Dec 2026 from Google Scholar / Crossref.)
+**Total in repository: 463 works.** (2 added 25 Nov, 1 added 27 Nov, 2 added 29 Nov, 1 added 2 Dec, 1 added 7 Dec, 1 added 9 Dec, 1 added 10 Dec, 1 added 11 Dec, 4 added 14 Dec, 2 added 17 Dec, 1 added 21 Dec and 1 added 22 Dec 2026 from Google Scholar / Crossref.)
 
 ## 5. Whole repository: indexing and citability (16 November 2026)
 
-**Total works: 462**
+**Total works: 463**
 
 | Indexing | Works |
 |---|---|
@@ -155,11 +155,11 @@ The ResearchGate profile lists 519 research items. After excluding 52 dataset/fi
 | Web of Science only | 2 |
 | **Indexed in at least one database** | **344** |
 | Not indexed (ResearchGate only) | 101 |
-| Not yet indexed (Google Scholar / Crossref additions, 25 Nov – 21 Dec 2026) | 17 |
+| Not yet indexed (Google Scholar / Crossref additions, 25 Nov – 22 Dec 2026) | 18 |
 
 | Citability | Works |
 |---|---|
-| Citable (has a DOI) | 415 |
+| Citable (has a DOI) | 416 |
 | Citable preprints (under review) | 2 |
 | Not citable: conference abstract/poster | 32 |
 | Not citable: retraction, retraction notice, correction or preface | 5 |
